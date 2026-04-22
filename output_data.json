@@ -1,0 +1,168 @@
+{
+  "_id": "",
+  "thuoc_tinh": {
+    "ten_van_ban": "Quy định về truy xuất nguồn gốc thực phẩm thuộc phạm vi quản lý của Bộ Công Thương",
+    "tinh_trang_hieu_luc": "Chưa có hiệu lực",
+    "so_ky_hieu": "11/2026/TT-BCT",
+    "ngay_ban_hanh": "27/02/2026",
+    "loai_van_ban": "Thông tư",
+    "ngay_co_hieu_luc": "16/04/2026",
+    "nguon_thu_thap": "",
+    "co_quan_ban_hanh": "Bộ Công Thương.",
+    "chuc_danh": "Thứ trưởng",
+    "nguoi_ky": "Trương Thanh Hoài",
+    "pham_vi": "Toàn quốc"
+  },
+  "van_ban_lien_quan": {
+    "van_ban_can_cu": [
+      "175258",
+      "177351",
+      "167051",
+      "161263",
+      "128513",
+      "25495",
+      "187151",
+      "187165",
+      "187164"
+    ]
+  },
+  "can_cu": [
+    "Căn cứ Luật An toàn thực phẩm số 55/2010/QH12 được sửa đổi, bổ sung một số điều bởi Luật sửa đổi, bổ sung một số điều của 11 Luật có liên quan đến quy hoạch số 28/2018/QH14",
+    "Căn cứ Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15",
+    "Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15",
+    "Căn cứ Nghị định số 46/2026/NĐ-CP của Chính phủ quy định chi tiết thi hành một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật An toàn thực phẩm",
+    "Căn cứ Nghị quyết số 66. 13/2026/NQ-CP của Chính phủ quy định về công bố, đăng ký sản phẩm thực phẩm",
+    "Căn cứ Nghị định số 55/2024/NĐ-CP của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng",
+    "Căn cứ Nghị định số 15/2018/NĐ-CP của Chính phủ quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm",
+    "Căn cứ Nghị định số 40/2025/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương, được sửa đổi, bổ sung bởi Nghị định số 109/2025/NĐ-CP và Nghị định số 193/2025/NĐ-CP",
+    "Căn cứ Nghị quyết số 09/2026/NQ-CP của Chính phủ tạm ngưng hiệu lực và điểu chỉnh thời hạn áp dụng Nghị định số 46/2026/NĐ-CP ngày 26 tháng 01 năm 2026 của Chính phủ quy định chi tiết thi hành một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật An toàn thực phẩm và Nghị quyết số 66. 13/2026/NQ-CP ngày 27 tháng 01 năm 2026 của Chính phủ về công bố, đăng ký sản phẩm thực phẩm",
+    "Theo đề nghị của Cục trưởng Cục Công nghiệp",
+    "Bộ trưởng Bộ Công Thương ban hành Thông tư quy định về truy xuất nguồn gốc thực phẩm thuộc phạm vi quản lý của Bộ Công Thương."
+  ],
+  "chuong": [
+    {
+      "so_chuong": "I",
+      "ten_chuong": "QUY ĐỊNH CHUNG",
+      "dieu": [
+        {
+          "so_dieu": "1",
+          "ten_dieu": "Phạm vi điều chỉnh"
+        },
+        {
+          "so_dieu": "2",
+          "ten_dieu": "Đối tượng áp dụng"
+        },
+        {
+          "so_dieu": "3",
+          "ten_dieu": "Giải thích từ ngữ"
+        },
+        {
+          "so_dieu": "4",
+          "ten_dieu": "Nguyên tắc áp dụng"
+        }
+      ]
+    },
+    {
+      "so_chuong": "II",
+      "ten_chuong": "HOẠT ĐỘNG TRUY XUẤT NGUỒN GỐC THỰC PHẨM",
+      "dieu": [
+        {
+          "so_dieu": "5",
+          "ten_dieu": "Thông tin truy xuất nguồn gốc thực phẩm"
+        },
+        {
+          "so_dieu": "6",
+          "ten_dieu": "Lưu trữ hồ sơ, dữ liệu truy xuất nguồn gốc"
+        },
+        {
+          "so_dieu": "7",
+          "ten_dieu": "Hoạt động truy xuất nguồn gốc thực phẩm của cơ sở sản xuất, kinh doanh thực phẩm"
+        },
+        {
+          "so_dieu": "8",
+          "ten_dieu": "Hoạt động giám sát, kiểm tra, xử lý của cơ quan nhà nước có thẩm quyền"
+        },
+        {
+          "so_dieu": "9",
+          "ten_dieu": "Hoạt động truy xuất nguồn gốc thực phẩm của người tiêu dùng và các tổ chức, cá nhân khác"
+        }
+      ]
+    },
+    {
+      "so_chuong": "III",
+      "ten_chuong": "HỆ THỐNG TRUY XUẤT NGUỒN GỐC THỰC PHẨM",
+      "dieu": [
+        {
+          "so_dieu": "10",
+          "ten_dieu": "Hệ thống truy xuất"
+        },
+        {
+          "so_dieu": "11",
+          "ten_dieu": "Yêu cầu kỹ thuật chung của Hệ thống truy xuất"
+        },
+        {
+          "so_dieu": "12",
+          "ten_dieu": "Mã truy xuất nguồn gốc thực phẩm"
+        },
+        {
+          "so_dieu": "13",
+          "ten_dieu": "Vật mang dữ liệu chứa mã truy xuất nguồn gốc thực phẩm"
+        },
+        {
+          "so_dieu": "14",
+          "ten_dieu": "Kết nối và chia sẻ dữ liệu liên ngành"
+        },
+        {
+          "so_dieu": "15",
+          "ten_dieu": "Lộ trình kết nối thông tin lên Hệ thống truy xuất"
+        },
+        {
+          "so_dieu": "16",
+          "ten_dieu": "Hỗ trợ thực hiện truy xuất nguồn gốc thực phẩm"
+        },
+        {
+          "so_dieu": "17",
+          "ten_dieu": "Nguồn kinh phí thực hiện"
+        }
+      ]
+    },
+    {
+      "so_chuong": "IV",
+      "ten_chuong": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
+      "dieu": [
+        {
+          "so_dieu": "18",
+          "ten_dieu": "Trách nhiệm của cơ sở sản xuất, kinh doanh thực phẩm"
+        },
+        {
+          "so_dieu": "19",
+          "ten_dieu": "Trách nhiệm của các đơn vị thuộc Bộ Công Thương"
+        },
+        {
+          "so_dieu": "20",
+          "ten_dieu": "Trách nhiệm của Ủy ban nhân dân các tỉnh, thành phố"
+        }
+      ]
+    },
+    {
+      "so_chuong": "V",
+      "ten_chuong": "TỔ CHỨC THỰC HIỆN",
+      "dieu": [
+        {
+          "so_dieu": "21",
+          "ten_dieu": "Điều khoản chuyển tiếp"
+        },
+        {
+          "so_dieu": "22",
+          "ten_dieu": "Điều khoản thi hành"
+        }
+      ]
+    }
+  ],
+  "metadata_he_thong": {
+    "ngay_crawl": "2026-04-01T20:14:28.457272",
+    "source_url": "https://vbpl.vn/TW/Pages/vbpq-van-ban-goc.aspx?ItemID=187166",
+    "doc_url": null,
+    "pdf_url": null
+  }
+}

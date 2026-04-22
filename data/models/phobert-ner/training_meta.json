@@ -1,0 +1,34 @@
+{
+  "best_epoch": 2,
+  "best_f1": 0.8315,
+  "id2label": {
+    "0": "O",
+    "1": "B-SO_HIEU",
+    "2": "I-SO_HIEU",
+    "3": "B-NGAY_BAN_HANH",
+    "4": "I-NGAY_BAN_HANH",
+    "5": "B-LOAI_VAN_BAN",
+    "6": "I-LOAI_VAN_BAN",
+    "7": "B-CO_QUAN",
+    "8": "I-CO_QUAN",
+    "9": "B-CHUC_DANH",
+    "10": "I-CHUC_DANH",
+    "11": "B-NGUOI_KY",
+    "12": "I-NGUOI_KY"
+  },
+  "label2id": {
+    "O": 0,
+    "B-SO_HIEU": 1,
+    "I-SO_HIEU": 2,
+    "B-NGAY_BAN_HANH": 3,
+    "I-NGAY_BAN_HANH": 4,
+    "B-LOAI_VAN_BAN": 5,
+    "I-LOAI_VAN_BAN": 6,
+    "B-CO_QUAN": 7,
+    "I-CO_QUAN": 8,
+    "B-CHUC_DANH": 9,
+    "I-CHUC_DANH": 10,
+    "B-NGUOI_KY": 11,
+    "I-NGUOI_KY": 12
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "130161",
+  "thuoc_tinh": {
+    "ten_van_ban": "Về việc ban hành Quy chế phối hợp công tác của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "tinh_trang_hieu_luc": "",
+    "so_ky_hieu": "19/2008/NQLT/CP-UBTUMTTQVN",
+    "ngay_ban_hanh": "22/08/2008",
+    "noi_ban_hanh": "Hà Nội",
+    "loai_van_ban": "Nghị quyết liên tịch",
+    "ngay_co_hieu_luc": "",
+    "nguon_thu_thap": "",
+    "co_quan_ban_hanh": "Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam",
+    "chuc_danh": "Thủ tướng",
+    "nguoi_ky": "",
+    "pham_vi": ""
+  },
+  "van_ban_lien_quan": {
+    "van_ban_can_cu": [],
+    "van_ban_bi_bai_bo": []
+  },
+  "can_cu": [
+    "Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001",
+    "Căn cứ Luật Mặt trận Tổ quốc Việt Nam ngày 12 tháng 6 năm 1999",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 12 tháng 11 năm 1996 và Luật sửa đổi, bổ sung một số điều của Luật ban hành văn bản quy phạm pháp luật ngày 16 tháng 12 năm 2002; Để tăng cường sự phối hợp công tác đối với các nhiệm vụ có liên quan, nhằm nâng cao hơn nữa hiệu quả hoạt động của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam trong thời kỳ mới"
+  ],
+  "chuong": [
+    {
+      "so_chuong": "0",
+      "ten_chuong": "",
+      "dieu": [
+        {
+          "so_dieu": "1",
+          "ten_dieu": "Ban hành kèm theo Nghị quyết này Quy chế phối hợp công tác của Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam"
+        },
+        {
+          "so_dieu": "2",
+          "ten_dieu": "Nghị quyết này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo và thay thế Quy chế về mối quan hệ công tác giữa Chính phủ và Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam ban hành ngày 24 tháng 4 năm 1996"
+        },
+        {
+          "so_dieu": "3",
+          "ten_dieu": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ; Ban Thường trực, các ban, đơn vị liên quan của Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình có trách nhiệm thi hành Nghị quyết này"
+        },
+        {
+          "so_dieu": "4",
+          "ten_dieu": "Về phối hợp thực hiện công tác bầu cử đại biểu Hội đồng nhân dân các cấp"
+        },
+        {
+          "so_dieu": "5",
+          "ten_dieu": "Về kiến nghị và trả lời kiến nghị của Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam"
+        },
+        {
+          "so_dieu": "6",
+          "ten_dieu": "Về các hoạt động giám sát và phản biện xã hội"
+        },
+        {
+          "so_dieu": "7",
+          "ten_dieu": "Về phối hợp ban hành văn bản liên tịch; gửi văn bản mới ban hành"
+        },
+        {
+          "so_dieu": "8",
+          "ten_dieu": "Về kinh phí hoạt động"
+        },
+        {
+          "so_dieu": "9",
+          "ten_dieu": "Về việc tham gia các kỳ họp, phiên họp"
+        },
+        {
+          "so_dieu": "10",
+          "ten_dieu": "Về trao đổi thông tin và làm việc liên tịch"
+        },
+        {
+          "so_dieu": "11",
+          "ten_dieu": "Tổ chức thực hiện"
+        }
+      ]
+    }
+  ],
+  "metadata_he_thong": {
+    "ngay_crawl": "2026-04-22T17:12:44.908044",
+    "source_url": null,
+    "doc_url": null,
+    "pdf_url": null
+  }
+}

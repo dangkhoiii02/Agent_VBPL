@@ -1,0 +1,310 @@
+{
+  "_id": "176310",
+  "thuoc_tinh": {
+    "ten_van_ban": "",
+    "tinh_trang_hieu_luc": "",
+    "so_ky_hieu": "",
+    "ngay_ban_hanh": "",
+    "loai_van_ban": "NGHỊ QUYẾT LIÊN TỊCH",
+    "ngay_co_hieu_luc": "",
+    "nguon_thu_thap": "",
+    "co_quan_ban_hanh": "",
+    "chuc_danh": "",
+    "nguoi_ky": "",
+    "pham_vi": ""
+  },
+  "van_ban_lien_quan": {
+    "van_ban_can_cu": [],
+    "van_ban_bi_bai_bo": []
+  },
+  "can_cu": [
+    "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+    "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14 và Luật số 62/2025/QH15",
+    "Căn cứ Luật Tổ chức Chính phủ số 76/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 47/2019/QH14",
+    "Căn cứ Luật Hoạt động giám sát của Quốc hội và Hội đồng nhân dân số 87/2015/QH13",
+    "Căn cứ Luật Tổ chức chính quyền địa phương số 77/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2017/QH14 và Luật số 47/2019/QH14",
+    "Căn cứ Luật Mặt trận Tổ quốc Việt Nam số 75/2015/QH13; Ủy ban Thường vụ Quốc hội, Chính phủ và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam ban hành Nghị quyết liên tịch quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp,"
+  ],
+  "chuong": [
+    {
+      "so_chuong": "I",
+      "ten_chuong": "NHỮNG QUY ĐỊNH CHUNG",
+      "dieu": [
+        {
+          "so_dieu": "1",
+          "ten_dieu": "Phạm vi điều chỉnh"
+        },
+        {
+          "so_dieu": "2",
+          "ten_dieu": "Giải thích từ ngữ"
+        },
+        {
+          "so_dieu": "3",
+          "ten_dieu": "Nguyên tắc tiếp xúc cử tri"
+        }
+      ]
+    },
+    {
+      "so_chuong": "II",
+      "ten_chuong": "QUYỀN VÀ TRÁCH NHIỆM CỦA CÁC CƠ QUAN, TỔ CHỨC",
+      "dieu": [
+        {
+          "so_dieu": "4",
+          "ten_dieu": "Quyền và trách nhiệm của đại biểu Quốc hội và đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "5",
+          "ten_dieu": "Quyền và trách nhiệm của cử tri"
+        },
+        {
+          "so_dieu": "6",
+          "ten_dieu": "Trách nhiệm của Đoàn đại biểu Quốc hội trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "7",
+          "ten_dieu": "Trách nhiệm của Thường trực Hội đồng nhân dân các cấp trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "8",
+          "ten_dieu": "Trách nhiệm của Thường trực Hội đồng nhân dân các cấp trong hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "9",
+          "ten_dieu": "Trách nhiệm của Tổ đại biểu Hội đồng nhân dân trong hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "10",
+          "ten_dieu": "Trách nhiệm của Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam ở địa phương trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "11",
+          "ten_dieu": "Trách nhiệm của Ban Thường trực Ủy ban Mặt trận Tổ quốc Việt Nam các cấp trong hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "12",
+          "ten_dieu": "Trách nhiệm của Ủy ban nhân dân các cấp trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "13",
+          "ten_dieu": "Trách nhiệm của Ủy ban nhân dân các cấp trong hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "14",
+          "ten_dieu": "Trách nhiệm của Thủ trưởng, Chủ tịch Công đoàn cơ quan, tổ chức nơi đại biểu Quốc hội, đại biểu Hội đồng nhân dân tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "15",
+          "ten_dieu": "Trách nhiệm của Tổng Thư ký Quốc hội, Văn phòng Quốc hội trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "16",
+          "ten_dieu": "Trách nhiệm của Văn phòng Đoàn đại biểu Quốc hội và Hội đồng nhân dân cấp tỉnh, Văn phòng Hội đồng nhân dân và Ủy ban nhân dân cấp huyện, bộ phận giúp việc Hội đồng nhân dân cấp xã trong hoạt động tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "17",
+          "ten_dieu": "Trách nhiệm của các cơ quan báo chí"
+        }
+      ]
+    },
+    {
+      "so_chuong": "III",
+      "ten_chuong": "HOẠT ĐỘNG, HÌNH THỨC, NỘI DUNG TIẾP XÚC CỬ TRI",
+      "dieu": [
+        {
+          "so_dieu": "18",
+          "ten_dieu": "Hoạt động tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "19",
+          "ten_dieu": "Hình thức, phương thức tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "20",
+          "ten_dieu": "Nội dung tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "21",
+          "ten_dieu": "Hội nghị tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "22",
+          "ten_dieu": "Đại biểu Quốc hội, đại biểu Hội đồng nhân dân các cấp cùng tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "23",
+          "ten_dieu": "Thành phần tham dự Hội nghị tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "24",
+          "ten_dieu": "Chương trình hội nghị tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "25",
+          "ten_dieu": "Tiếp xúc cử tri định kỳ trước và sau kỳ họp thường lệ của Quốc hội"
+        },
+        {
+          "so_dieu": "26",
+          "ten_dieu": "Tiếp xúc cử tri định kỳ trước và sau kỳ họp thường lệ của Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "27",
+          "ten_dieu": "Tiếp xúc cử tri nơi cư trú"
+        },
+        {
+          "so_dieu": "28",
+          "ten_dieu": "Tiếp xúc cử tri nơi làm việc"
+        },
+        {
+          "so_dieu": "29",
+          "ten_dieu": "Tiếp xúc cử tri theo chuyên đề, lĩnh vực"
+        },
+        {
+          "so_dieu": "30",
+          "ten_dieu": "Tiếp xúc cử tri theo đối tượng của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "31",
+          "ten_dieu": "Tiếp xúc cử tri ngoài địa bàn tỉnh, thành phố, nơi đại biểu Quốc hội ứng cử hoặc chuyển sinh hoạt đến"
+        },
+        {
+          "so_dieu": "32",
+          "ten_dieu": "Tiếp xúc cử tri ngoài đơn vị bầu cử của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "33",
+          "ten_dieu": "Tiếp xúc với cá nhân hoặc nhóm cử tri"
+        },
+        {
+          "so_dieu": "34",
+          "ten_dieu": "Tiếp xúc cử tri trước và sau kỳ họp bất thường của Quốc hội, kỳ họp chuyên đề hoặc giải quyết các vấn đề phát sinh đột xuất của Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "35",
+          "ten_dieu": "Tiếp xúc cử tri trực tuyến, tiếp xúc cử tri trực tiếp kết hợp với trực tuyến"
+        },
+        {
+          "so_dieu": "36",
+          "ten_dieu": "Tiếp xúc cử tri trong tình hình thiên tai, dịch bệnh hoặc sự kiện bất khả kháng"
+        }
+      ]
+    },
+    {
+      "so_chuong": "IV",
+      "ten_chuong": "TẬP HỢP, TỔNG HỢP Ý KIẾN, KIẾN NGHỊ CỦA CỬ TRI",
+      "dieu": [
+        {
+          "so_dieu": "37",
+          "ten_dieu": "Tập hợp, tổng hợp, chuyển ý kiến, kiến nghị của cử tri thông qua hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "38",
+          "ten_dieu": "Thu thập, tổng hợp ý kiến, kiến nghị của cử tri trước và sau kỳ họp bất thường của Quốc hội"
+        },
+        {
+          "so_dieu": "39",
+          "ten_dieu": "Báo cáo tổng hợp ý kiến, kiến nghị của cử tri của Đoàn đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "40",
+          "ten_dieu": "Báo cáo tổng hợp ý kiến, kiến nghị của cử tri và Nhân dân cả nước"
+        },
+        {
+          "so_dieu": "41",
+          "ten_dieu": "Tập hợp, tổng hợp, chuyển ý kiến, kiến nghị của cử tri thông qua hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "42",
+          "ten_dieu": "Báo cáo tổng hợp ý kiến, kiến nghị của cử tri của Thường trực Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "43",
+          "ten_dieu": "Tổng hợp nhận xét của cử tri thông qua hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        }
+      ]
+    },
+    {
+      "so_chuong": "V",
+      "ten_chuong": "TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN",
+      "dieu": [
+        {
+          "so_dieu": "44",
+          "ten_dieu": "Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Quốc hội"
+        },
+        {
+          "so_dieu": "45",
+          "ten_dieu": "Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "46",
+          "ten_dieu": "Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Chính phủ, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân, các cơ quan chuyên môn thuộc Ủy ban nhân dân"
+        },
+        {
+          "so_dieu": "47",
+          "ten_dieu": "Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của Tòa án nhân dân, Viện kiểm sát nhân dân, Kiểm toán nhà nước"
+        },
+        {
+          "so_dieu": "48",
+          "ten_dieu": "Trách nhiệm giải quyết, trả lời kiến nghị của cử tri liên quan đến hoạt động của của cơ quan, tổ chức, cá nhân ở địa phương"
+        },
+        {
+          "so_dieu": "49",
+          "ten_dieu": "Thời hạn giải quyết, trả lời kiến nghị của cử tri, báo cáo kết quả giải quyết kiến nghị của cử tri đối với hoạt động tiếp xúc cử tri của đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "50",
+          "ten_dieu": "Thời hạn giải quyết, trả lời cử tri, báo cáo kết quả giải quyết kiến nghị của cử tri đối với hoạt động tiếp xúc cử tri của đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "51",
+          "ten_dieu": "Công khai kết quả giải quyết, trả lời kiến nghị của cử tri"
+        }
+      ]
+    },
+    {
+      "so_chuong": "VI",
+      "ten_chuong": "GIÁM SÁT VIỆC GIẢI QUYẾT, TRẢ LỜI KIẾN NGHỊ CỦA CỬ TRI",
+      "dieu": [
+        {
+          "so_dieu": "52",
+          "ten_dieu": "Cơ quan giúp Ủy ban Thường vụ Quốc hội giám sát việc giải quyết, trả lời kiến nghị của cử tri"
+        },
+        {
+          "so_dieu": "53",
+          "ten_dieu": "Trách nhiệm tham gia giám sát việc giải quyết, trả lời kiến nghị của cử tri"
+        },
+        {
+          "so_dieu": "54",
+          "ten_dieu": "Xem xét kết quả giám sát việc giải quyết, trả lời kiến nghị của cử tri tại kỳ họp Quốc hội, kỳ họp Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "55",
+          "ten_dieu": "Ủy ban Thường vụ Quốc hội xem xét, thảo luận về nội dung kiến nghị của cử tri và Nhân dân; tình hình tiếp nhận, giải quyết, trả lời kiến nghị của cử tri tại báo cáo về công tác dân nguyện"
+        }
+      ]
+    },
+    {
+      "so_chuong": "VII",
+      "ten_chuong": "ĐIỀU KHOẢN THI HÀNH",
+      "dieu": [
+        {
+          "so_dieu": "56",
+          "ten_dieu": "Tổ chức thi hành"
+        },
+        {
+          "so_dieu": "57",
+          "ten_dieu": "Kinh phí bảo đảm hoạt động tiếp xúc cử tri"
+        },
+        {
+          "so_dieu": "58",
+          "ten_dieu": "Hiệu lực thi hành"
+        }
+      ]
+    }
+  ],
+  "metadata_he_thong": {
+    "ngay_crawl": "2026-04-22T11:34:20.171652",
+    "source_url": null,
+    "doc_url": null,
+    "pdf_url": null
+  }
+}

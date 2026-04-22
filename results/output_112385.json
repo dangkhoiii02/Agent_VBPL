@@ -1,0 +1,29 @@
+{
+  "_id": "112385",
+  "thuoc_tinh": {
+    "ten_van_ban": "",
+    "tinh_trang_hieu_luc": "",
+    "so_ky_hieu": "04/1985/NQLT",
+    "ngay_ban_hanh": "16/11/1985",
+    "noi_ban_hanh": "Hà Nội",
+    "loai_van_ban": "Nghị quyết liên tịch",
+    "ngay_co_hieu_luc": "",
+    "nguon_thu_thap": "",
+    "co_quan_ban_hanh": "Bộ Tư Pháp-Trung Ương Đoàn Thanh Niên Cộng Sản Hồ Chí Minh",
+    "chuc_danh": "Bộ trưởng",
+    "nguoi_ky": "Phan Hiền",
+    "pham_vi": ""
+  },
+  "van_ban_lien_quan": {
+    "van_ban_can_cu": [],
+    "van_ban_bi_bai_bo": []
+  },
+  "can_cu": [],
+  "chuong": [],
+  "metadata_he_thong": {
+    "ngay_crawl": "2026-04-22T17:11:05.978586",
+    "source_url": null,
+    "doc_url": null,
+    "pdf_url": null
+  }
+}

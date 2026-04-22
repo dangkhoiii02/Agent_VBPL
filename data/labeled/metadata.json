@@ -1,0 +1,57 @@
+{
+  "labels": [
+    "O",
+    "B-SO_HIEU",
+    "I-SO_HIEU",
+    "B-NGAY_BAN_HANH",
+    "I-NGAY_BAN_HANH",
+    "B-LOAI_VAN_BAN",
+    "I-LOAI_VAN_BAN",
+    "B-CO_QUAN",
+    "I-CO_QUAN",
+    "B-CHUC_DANH",
+    "I-CHUC_DANH",
+    "B-NGUOI_KY",
+    "I-NGUOI_KY"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-SO_HIEU": 1,
+    "I-SO_HIEU": 2,
+    "B-NGAY_BAN_HANH": 3,
+    "I-NGAY_BAN_HANH": 4,
+    "B-LOAI_VAN_BAN": 5,
+    "I-LOAI_VAN_BAN": 6,
+    "B-CO_QUAN": 7,
+    "I-CO_QUAN": 8,
+    "B-CHUC_DANH": 9,
+    "I-CHUC_DANH": 10,
+    "B-NGUOI_KY": 11,
+    "I-NGUOI_KY": 12
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-SO_HIEU",
+    "2": "I-SO_HIEU",
+    "3": "B-NGAY_BAN_HANH",
+    "4": "I-NGAY_BAN_HANH",
+    "5": "B-LOAI_VAN_BAN",
+    "6": "I-LOAI_VAN_BAN",
+    "7": "B-CO_QUAN",
+    "8": "I-CO_QUAN",
+    "9": "B-CHUC_DANH",
+    "10": "I-CHUC_DANH",
+    "11": "B-NGUOI_KY",
+    "12": "I-NGUOI_KY"
+  },
+  "num_labels": 13,
+  "total_samples": 12481,
+  "train_samples": 9984,
+  "val_samples": 2497,
+  "stats": {
+    "docx": 31,
+    "txt": 40,
+    "synth": 12410,
+    "skipped": 1
+  }
+}

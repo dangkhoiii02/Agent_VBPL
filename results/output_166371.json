@@ -1,0 +1,185 @@
+{
+  "_id": "166371",
+  "thuoc_tinh": {
+    "ten_van_ban": "",
+    "tinh_trang_hieu_luc": "",
+    "so_ky_hieu": "",
+    "ngay_ban_hanh": "",
+    "loai_van_ban": "",
+    "ngay_co_hieu_luc": "",
+    "nguon_thu_thap": "",
+    "co_quan_ban_hanh": "",
+    "chuc_danh": "",
+    "nguoi_ky": "",
+    "pham_vi": ""
+  },
+  "van_ban_lien_quan": {
+    "van_ban_can_cu": [],
+    "van_ban_bi_bai_bo": []
+  },
+  "can_cu": [
+    "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+    "Căn cứ Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân số 85/2015/QH13",
+    "Căn cứ Luật Ban hành văn bản quy phạm pháp luật số 80/2015/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 63/2020/QH14; Ủy ban Thường vụ Quốc hội, Chính phủ và Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam ban hành Nghị quyết liên tịch hướng dẫn quy trình hiệp thương, giới thiệu người ứng cử đại biểu Quốc hội khóa XV, đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2021-2026."
+  ],
+  "chuong": [
+    {
+      "so_chuong": "I",
+      "ten_chuong": "TỔ CHỨC HỘI NGHỊ HIỆP THƯƠNG LẦN THỨ NHẤT",
+      "dieu": [
+        {
+          "so_dieu": "1",
+          "ten_dieu": "Tổ chức hội nghị hiệp thương lần thứ nhất"
+        },
+        {
+          "so_dieu": "2",
+          "ten_dieu": "Nội dung, thủ tục tổ chức hội nghị hiệp thương lần thứ nhất"
+        },
+        {
+          "so_dieu": "3",
+          "ten_dieu": "Điều chỉnh và hướng dẫn việc giới thiệu người ứng cử"
+        },
+        {
+          "so_dieu": "4",
+          "ten_dieu": "Tổ chức hội nghị hiệp thương lần thứ nhất"
+        },
+        {
+          "so_dieu": "5",
+          "ten_dieu": "Nội dung, thủ tục tổ chức hội nghị hiệp thương lần thứ nhất"
+        },
+        {
+          "so_dieu": "6",
+          "ten_dieu": "Điều chỉnh và hướng dẫn việc giới thiệu người ứng cử"
+        }
+      ]
+    },
+    {
+      "so_chuong": "II",
+      "ten_chuong": "CƠ QUAN, TỔ CHỨC, ĐƠN VỊ GIỚI THIỆU NGƯỜI ỨNG CỬ",
+      "dieu": [
+        {
+          "so_dieu": "7",
+          "ten_dieu": "Cơ quan, tổ chức, đơn vị tiến hành giới thiệu người ứng cử đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "8",
+          "ten_dieu": "Họp ban lãnh đạo cơ quan, tổ chức, đơn vị để dự kiến người giới thiệu ứng cử đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "9",
+          "ten_dieu": "Hội nghị lấy ý kiến của cử tri tại cơ quan, tổ chức, đơn vị đối với người được dự kiến giới thiệu ứng cử đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "10",
+          "ten_dieu": "Hội nghị ban lãnh đạo mở rộng của cơ quan, tổ chức, đơn vị để thảo luận, giới thiệu người ứng cử đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "11",
+          "ten_dieu": "Việc nộp hồ sơ ứng cử của người ứng cử đại biểu Quốc hội và biên bản hội nghị"
+        },
+        {
+          "so_dieu": "12",
+          "ten_dieu": "Cơ quan, tổ chức, đơn vị tiến hành giới thiệu người ứng cử đại biểu Hội đồng nhân dân cấp tỉnh, cấp huyện, cấp xã"
+        },
+        {
+          "so_dieu": "13",
+          "ten_dieu": "Họp ban lãnh đạo cơ quan, tổ chức, đơn vị để dự kiến giới thiệu người ứng cử đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "14",
+          "ten_dieu": "Hội nghị lấy ý kiến của cử tri nơi công tác đối với người được dự kiến giới thiệu ứng cử đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "15",
+          "ten_dieu": "Hội nghị ban lãnh đạo mở rộng của cơ quan, tổ chức, đơn vị để thảo luận, giới thiệu người ứng cử đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "16",
+          "ten_dieu": "Việc nộp hồ sơ ứng cử của người ứng cử đại biểu Hội đồng nhân dân và biên bản hội nghị"
+        }
+      ]
+    },
+    {
+      "so_chuong": "III",
+      "ten_chuong": "TỔ CHỨC HỘI NGHỊ HIỆP THƯƠNG LẦN THỨ HAI ĐỂ THỎA THUẬN LẬP DANH SÁCH SƠ BỘ NHỮNG NGƯỜI ỨNG CỬ",
+      "dieu": [
+        {
+          "so_dieu": "17",
+          "ten_dieu": "Tổ chức hội nghị hiệp thương lần thứ hai"
+        },
+        {
+          "so_dieu": "18",
+          "ten_dieu": "Nội dung, thủ tục tổ chức hội nghị hiệp thương lần thứ hai"
+        },
+        {
+          "so_dieu": "19",
+          "ten_dieu": "Hội nghị hiệp thương lần thứ hai"
+        },
+        {
+          "so_dieu": "20",
+          "ten_dieu": "Nội dung, thủ tục tổ chức hội nghị hiệp thương lần thứ hai"
+        }
+      ]
+    },
+    {
+      "so_chuong": "IV",
+      "ten_chuong": "TỔ CHỨC HỘI NGHỊ LẤY Ý KIẾN NHẬN XÉT VÀ TÍN NHIỆM",
+      "dieu": [
+        {
+          "so_dieu": "21",
+          "ten_dieu": "Tổ chức hội nghị cử tri đối với người ứng cử đại biểu Quốc hội"
+        },
+        {
+          "so_dieu": "22",
+          "ten_dieu": "Tổ chức hội nghị cử tri đối với người ứng cử đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "23",
+          "ten_dieu": "Xác minh và trả lời các vụ việc mà cử tri nêu đối với người ứng cử đại biểu Quốc hội, đại biểu Hội đồng nhân dân"
+        },
+        {
+          "so_dieu": "24",
+          "ten_dieu": "Điều chỉnh lần thứ hai về cơ cấu, thành phần, số lượng người ứng cử đại biểu Quốc hội"
+        }
+      ]
+    },
+    {
+      "so_chuong": "V",
+      "ten_chuong": "TỔ CHỨC HỘI NGHỊ HIỆP THƯƠNG LẦN THỨ BA ĐỂ LỰA CHỌN, LẬP DANH SÁCH NHỮNG NGƯỜI ĐỦ TIÊU CHUẨN ỨNG CỬ",
+      "dieu": [
+        {
+          "so_dieu": "25",
+          "ten_dieu": "Tổ chức hội nghị hiệp thương lần thứ ba"
+        },
+        {
+          "so_dieu": "26",
+          "ten_dieu": "Nội dung, thủ tục tổ chức hội nghị hiệp thương lần thứ ba"
+        },
+        {
+          "so_dieu": "27",
+          "ten_dieu": "Tổ chức hội nghị hiệp thương lần thứ ba"
+        },
+        {
+          "so_dieu": "28",
+          "ten_dieu": "Nội dung, thủ tục tổ chức hội nghị hiệp thương lần thứ ba"
+        }
+      ]
+    },
+    {
+      "so_chuong": "VI",
+      "ten_chuong": "ĐIỀU KHOẢN THI HÀNH",
+      "dieu": [
+        {
+          "so_dieu": "29",
+          "ten_dieu": "Điều khoản thi hành"
+        }
+      ]
+    }
+  ],
+  "metadata_he_thong": {
+    "ngay_crawl": "2026-04-21T11:10:19.849291",
+    "source_url": null,
+    "doc_url": null,
+    "pdf_url": null
+  }
+}
